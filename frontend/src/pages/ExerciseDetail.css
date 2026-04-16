@@ -1,0 +1,60 @@
+.detail-page { min-height: 100vh; background-color: var(--beige); }
+.detail-main { max-width: 1100px; margin: 0 auto; padding: 32px 24px 80px; }
+
+.breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 36px; font-size: 0.875rem; }
+.breadcrumb-link { background: none; border: none; color: var(--olive); cursor: pointer; font-size: 0.875rem; font-family: var(--font-body); font-weight: 600; padding: 0; transition: var(--transition); }
+.breadcrumb-link:hover { text-decoration: underline; }
+.breadcrumb-sep { color: var(--text-light); font-size: 1rem; }
+.breadcrumb-current { color: var(--text-medium); font-weight: 500; }
+
+.detail-content { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+
+.detail-media { display: flex; flex-direction: column; background: var(--white); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.08); position: sticky; top: 90px; }
+
+.media-tabs { display: flex; border-bottom: 2px solid var(--beige-dark); }
+.media-tab { flex: 1; padding: 14px 10px; background: none; border: none; font-family: var(--font-body); font-size: 0.875rem; font-weight: 700; color: var(--text-light); cursor: pointer; transition: var(--transition); border-bottom: 3px solid transparent; margin-bottom: -2px; }
+.media-tab:hover { color: var(--olive); background: var(--beige); }
+.media-tab.active { color: var(--olive); border-bottom-color: var(--olive); background: var(--beige); }
+
+.media-content { min-height: 300px; }
+.media-image-wrap { width: 100%; }
+.detail-image { width: 100%; max-height: 400px; object-fit: cover; display: block; }
+.media-video-wrap { width: 100%; background: #000; }
+.detail-video { width: 100%; max-height: 400px; display: block; }
+
+.media-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 280px; gap: 12px; color: var(--text-light); background: var(--beige-dark); }
+.media-placeholder span { font-size: 3rem; }
+
+.media-description-content { padding: 28px; }
+.how-to-title { display: flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-size: 1.1rem; font-weight: 700; color: var(--olive); margin-bottom: 16px; }
+.detail-description { font-size: 1rem; color: var(--text-medium); line-height: 1.8; }
+
+.back-btn-detail { display: flex; align-items: center; gap: 8px; padding: 14px 20px; background: var(--beige); color: var(--olive); border: none; font-family: var(--font-body); font-size: 0.875rem; font-weight: 700; cursor: pointer; transition: var(--transition); border-top: 2px solid var(--beige-dark); width: 100%; }
+.back-btn-detail:hover { background: var(--olive); color: var(--white); }
+
+.detail-info { padding: 8px 0; }
+.detail-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.detail-title { font-family: var(--font-heading); font-size: 2.4rem; font-weight: 900; color: var(--text-dark); line-height: 1.15; margin-bottom: 6px; }
+.detail-name-en { font-size: 1rem; color: var(--text-light); font-style: italic; margin-bottom: 28px; }
+
+.detail-target-card { background: var(--white); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 28px; border-left: 4px solid var(--olive); box-shadow: 0 2px 8px var(--shadow); }
+.detail-target-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-light); margin-bottom: 6px; }
+.detail-target-value { display: flex; align-items: center; gap: 8px; font-size: 1rem; font-weight: 700; color: var(--olive); }
+
+.detail-instructions { margin-bottom: 32px; }
+.instructions-title { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; color: var(--text-dark); margin-bottom: 20px; }
+.instructions-steps { display: flex; flex-direction: column; gap: 14px; }
+.instruction-step { display: flex; gap: 14px; align-items: flex-start; }
+.step-num { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; background: var(--olive); color: var(--white); border-radius: 50%; font-size: 0.8rem; font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+.instruction-step p { font-size: 0.95rem; color: var(--text-medium); line-height: 1.7; }
+
+.detail-media-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+.detail-media-buttons .btn { flex: 1; min-width: 140px; }
+
+.detail-not-found { display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 80px; color: var(--text-medium); }
+
+@media (max-width: 900px) {
+  .detail-content { grid-template-columns: 1fr; }
+  .detail-media { position: static; }
+  .detail-title { font-size: 1.9rem; }
+}

@@ -1,0 +1,68 @@
+.navbar {
+  background-color: var(--white);
+  box-shadow: 0 2px 16px var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 3px solid var(--olive);
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-icon { font-size: 1.6rem; }
+
+.logo-text {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--olive);
+  letter-spacing: -0.5px;
+}
+
+.navbar-links { display: flex; gap: 8px; }
+
+.navbar-home-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 20px;
+  border-radius: var(--radius);
+  background-color: var(--olive);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+
+.navbar-home-btn:hover,
+.navbar-home-btn.active {
+  background-color: var(--olive-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.navbar-user { display: flex; align-items: center; gap: 16px; }
+.navbar-username { font-size: 0.9rem; color: var(--text-medium); }
+.navbar-username strong { color: var(--olive); }
+
+@media (max-width: 600px) {
+  .navbar-username { display: none; }
+  .logo-text { font-size: 1.3rem; }
+}
